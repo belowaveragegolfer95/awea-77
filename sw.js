@@ -1,5 +1,5 @@
 // Breeze service worker: network-first app shell (updates appear straight away), cached fallback offline.
-const CACHE = 'breeze-v1.0';
+const CACHE = 'breeze-v1.1';
 const SHELL = ['./', './index.html', './apple-touch-icon.png', './icon-192.png', './manifest.webmanifest'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL))); self.skipWaiting(); });
 self.addEventListener('activate', e => e.waitUntil(
